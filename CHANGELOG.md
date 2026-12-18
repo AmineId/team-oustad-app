@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [1.0.0-beta.132](https://github.com/AmineId/team-oustad-app/compare/v1.0.0-beta.131...v1.0.0-beta.132) (2026-12-18)
+
+
+### 🐛 Bug Fixes
+
+* **sessions:** calendrier traduit en français, anglais et arabe ([#48](https://github.com/AmineId/team-oustad-app/issues/48)) ([2968196](https://github.com/AmineId/team-oustad-app/commit/2968196754e66503f6b2cc4720bfdbf39362e2b8))
+
 ## [1.0.0-beta.131](https://github.com/AmineId/team-oustad-app/compare/v1.0.0-beta.130...v1.0.0-beta.131) (2026-12-18)
 
 
